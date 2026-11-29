@@ -249,5 +249,7 @@ Staff: tasting room and production updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
